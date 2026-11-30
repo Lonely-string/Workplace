@@ -11,14 +11,12 @@
             "id": "87e315af65d0c3e0",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "RF-DACSharedFolder/DSP与通信原理/Root-raised-cosine(RRC) Filter.md",
-                "mode": "source",
-                "source": false
+                "file": "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261014123117188.png"
               },
-              "icon": "lucide-file",
-              "title": "Root-raised-cosine(RRC) Filter"
+              "icon": "lucide-image",
+              "title": "file-20261014123117188"
             }
           },
           {
@@ -202,20 +200,22 @@
   },
   "active": "87e315af65d0c3e0",
   "lastOpenFiles": [
-    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261127150956122.png",
-    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261127141212982.png",
-    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261127141138534.png",
-    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261127134235114.png",
-    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261126212224503.png",
-    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261126203611398.png",
-    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261126195910221.png",
-    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261126154309292.png",
-    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261126145535224.png",
-    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261126143937221.png",
-    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261126121754043.png",
+    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261014123117186.png",
+    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261014123117188.png",
+    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261014123117184.png",
+    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/主从触发器/file-20261021133105181.png",
+    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/主从触发器/file-20261021133105179.png",
+    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/后仿ADE XL设置.md",
+    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/Layout绘制.md",
+    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/asset/file-20260115191443069.png",
+    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/asset/file-20260115191325413.png",
+    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/asset/file-20260115190555362.png",
+    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/asset/file-20260114142900098.png",
+    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/asset/file-20260114142818009.png",
+    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/asset/file-20260114142114390.png",
+    "RF-DACSharedFolder/DSP与通信原理/Root-raised-cosine(RRC) Filter.md",
     "RF-DACSharedFolder/DSP与通信原理/Signal and System.md",
     "RF-DACSharedFolder/DSP与通信原理/Demodulation and EVM.md",
-    "RF-DACSharedFolder/DSP与通信原理/Root-raised-cosine(RRC) Filter.md",
     "RF-DACSharedFolder/DSP与通信原理/Polyphase Interpolator and Decimator.md",
     "RF-DACSharedFolder/RFDAC V5/电路模块与具体指标规划.md",
     "RF-DACSharedFolder/RFDAC V5/C55LP PDK相关/fujitsu C55LP数字后端流程.md",
@@ -227,7 +227,6 @@
     "RF-DACSharedFolder/工具与命令/FPGA芯片测试/核心板信息说明.md",
     "RF-DACSharedFolder/工具与命令/Obsidian/知识库搭建流程.md",
     "RF-DACSharedFolder/工具与命令/Obsidian/知识库搭建流程AI优化版.md",
-    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/Layout绘制.md",
     "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/PEX相关操作.md",
     "RF-DACSharedFolder/工具与命令/Github命令行.md",
     "RF-DACSharedFolder/README.md",
