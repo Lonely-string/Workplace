@@ -11,12 +11,14 @@
             "id": "87e315af65d0c3e0",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261014123117188.png"
+                "file": "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/Deserializer Interface设计.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "file-20261014123117188"
+              "icon": "lucide-file",
+              "title": "Deserializer Interface设计"
             }
           },
           {
@@ -198,26 +200,29 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "87e315af65d0c3e0",
+  "active": "a8f758b2c4cf6258",
   "lastOpenFiles": [
-    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261014123117186.png",
+    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261130162742990.png",
+    "RF-DACSharedFolder/RFDAC V5/电路模块与具体指标规划.md",
+    "RF-DACSharedFolder/README.md",
+    "组会 11.11.md",
+    "Efficient_Digital_Quadrature_Transmitter_Based_on_IQ_Cell_Sharing.md",
+    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261014123117240.png",
+    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261014123117242.png",
+    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261014123117213.png",
+    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261014123117193.png",
+    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261014123117191.png",
     "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261014123117188.png",
+    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261014123117186.png",
     "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261014123117184.png",
     "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/主从触发器/file-20261021133105181.png",
     "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/主从触发器/file-20261021133105179.png",
     "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/后仿ADE XL设置.md",
     "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/Layout绘制.md",
-    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/asset/file-20260115191443069.png",
-    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/asset/file-20260115191325413.png",
-    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/asset/file-20260115190555362.png",
-    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/asset/file-20260114142900098.png",
-    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/asset/file-20260114142818009.png",
-    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/asset/file-20260114142114390.png",
     "RF-DACSharedFolder/DSP与通信原理/Root-raised-cosine(RRC) Filter.md",
     "RF-DACSharedFolder/DSP与通信原理/Signal and System.md",
     "RF-DACSharedFolder/DSP与通信原理/Demodulation and EVM.md",
     "RF-DACSharedFolder/DSP与通信原理/Polyphase Interpolator and Decimator.md",
-    "RF-DACSharedFolder/RFDAC V5/电路模块与具体指标规划.md",
     "RF-DACSharedFolder/RFDAC V5/C55LP PDK相关/fujitsu C55LP数字后端流程.md",
     "RF-DACSharedFolder/RFDAC V5/基带接口/RFDAC V5 FPGA基带接口设计与实现记录.md",
     "RF-DACSharedFolder/RFDAC V5/核心参考文献/文献IEEE DOI.md",
@@ -229,11 +234,8 @@
     "RF-DACSharedFolder/工具与命令/Obsidian/知识库搭建流程AI优化版.md",
     "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/PEX相关操作.md",
     "RF-DACSharedFolder/工具与命令/Github命令行.md",
-    "RF-DACSharedFolder/README.md",
     "RRC Filter.md",
-    "组会 11.11.md",
     "RF-DACSharedFolder/DSP与通信原理/Signal and System 1.md",
-    "Efficient_Digital_Quadrature_Transmitter_Based_on_IQ_Cell_Sharing.md",
     "RF-DACSharedFolder/RFDAC V3测试/GTA测试 FPGA.md",
     "附件"
   ]
