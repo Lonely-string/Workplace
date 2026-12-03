@@ -35,7 +35,8 @@
               "title": "Deserializer Interface设计"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -200,7 +201,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "87e315af65d0c3e0",
+  "active": "f78a4c8b048193e9",
   "lastOpenFiles": [
     "RF-DACSharedFolder/RFDAC V5/电路模块与具体指标规划.md",
     "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/Deserializer Interface设计.md",
