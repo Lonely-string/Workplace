@@ -11,14 +11,12 @@
             "id": "87e315af65d0c3e0",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/Deserializer Interface设计.md",
-                "mode": "source",
-                "source": false
+                "file": "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/assets/后仿ADE XL设置/file-20261108184313189.png"
               },
-              "icon": "lucide-file",
-              "title": "Deserializer Interface设计"
+              "icon": "lucide-image",
+              "title": "file-20261108184313189"
             }
           },
           {
@@ -35,8 +33,7 @@
               "title": "Deserializer Interface设计"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -201,35 +198,38 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f78a4c8b048193e9",
+  "active": "87e315af65d0c3e0",
   "lastOpenFiles": [
-    "RF-DACSharedFolder/RFDAC V5/电路模块与具体指标规划.md",
+    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/assets/后仿ADE XL设置/file-20261108184430519.png",
+    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/assets/后仿ADE XL设置/file-20261108184313189.png",
+    "RF-DACSharedFolder/工具与命令/Linux与端口设置.md",
+    "RF-DACSharedFolder/工具与命令/Github命令行.md",
+    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/PEX相关操作.md",
+    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/Layout绘制.md",
+    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/后仿ADE XL设置.md",
+    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/assets/PEX相关操作/file-20261110153224863.png",
+    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/assets/PEX相关操作/file-20261110153037301.png",
+    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/assets/PEX相关操作/file-20261110152827752.png",
+    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/assets/PEX相关操作/file-20261110152556058.png",
+    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/assets/PEX相关操作/file-20261110151605716.png",
+    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/assets/Layout绘制/file-20261104194606057.png",
+    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/assets/Layout绘制/file-20261104194500551.png",
+    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/assets/Layout绘制/file-20261104194345257.png",
+    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/assets/Layout绘制/file-20261104194254516.png",
     "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/Deserializer Interface设计.md",
-    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261130162742990.png",
-    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261127150956122.png",
-    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261126203611398.png",
-    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261126143937221.png",
-    "RF-DACSharedFolder/RFDAC V5/Deserializer Link设计/assets/Deserializer Interface设计/file-20261014123117184.png",
-    "RF-DACSharedFolder/系统设计/assets/Direct-RF TX SNR链路预算/file-20260906152956116.png",
+    "RF-DACSharedFolder/RFDAC V5/电路模块与具体指标规划.md",
     "RF-DACSharedFolder/系统设计/assets/Direct-RF TX SNR链路预算",
     "RF-DACSharedFolder/系统设计/Direct-RF TX SNR链路预算.md",
     "RF-DACSharedFolder/系统设计/assets",
     "RF-DACSharedFolder/系统设计",
-    "RF-DACSharedFolder/工具与命令/assets/Linux与端口设置/file-20261108143938774.png",
     "RF-DACSharedFolder/工具与命令/assets/Linux与端口设置",
     "RF-DACSharedFolder/工具与命令/assets",
-    "RF-DACSharedFolder/工具与命令/Linux与端口设置.md",
-    "RF-DACSharedFolder/RFDAC V5/assets/RFDAC V5系统功能仿真方案/file-20261031161304338.png",
-    "RF-DACSharedFolder/RFDAC V5/assets/RFDAC V5系统功能仿真方案/file-20261031161140828.png",
     "RF-DACSharedFolder/RFDAC V5/assets/RFDAC V5系统功能仿真方案",
     "RF-DACSharedFolder/RFDAC V5/assets",
     "RF-DACSharedFolder/RFDAC V5/RFDAC V5系统功能仿真方案.md",
-    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/assets/后仿ADE XL设置/file-20261108185410376.png",
     "RF-DACSharedFolder/README.md",
     "组会 11.11.md",
     "Efficient_Digital_Quadrature_Transmitter_Based_on_IQ_Cell_Sharing.md",
-    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/后仿ADE XL设置.md",
-    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/Layout绘制.md",
     "RF-DACSharedFolder/DSP与通信原理/Root-raised-cosine(RRC) Filter.md",
     "RF-DACSharedFolder/DSP与通信原理/Signal and System.md",
     "RF-DACSharedFolder/DSP与通信原理/Demodulation and EVM.md",
@@ -242,8 +242,6 @@
     "RF-DACSharedFolder/工具与命令/FPGA芯片测试/核心板信息说明.md",
     "RF-DACSharedFolder/工具与命令/Obsidian/知识库搭建流程.md",
     "RF-DACSharedFolder/工具与命令/Obsidian/知识库搭建流程AI优化版.md",
-    "RF-DACSharedFolder/工具与命令/Virtuoso相关操作/PEX相关操作.md",
-    "RF-DACSharedFolder/工具与命令/Github命令行.md",
     "RRC Filter.md",
     "附件"
   ]
